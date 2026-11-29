@@ -1,0 +1,10 @@
+.App {
+    min-height: 100vh;
+    background-color: #FAEDE0;
+}
+
+/* selection color */
+::selection {
+    background: #7BB286;
+    color: #fff;
+}
