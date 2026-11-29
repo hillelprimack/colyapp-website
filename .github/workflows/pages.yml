@@ -28,7 +28,7 @@ jobs:
       # index.html so deep links (/legal/privacy, /support...) load with 200.
       - name: Route folders
         run: |
-          for r in support admin legal/privacy legal/terms legal/cookies legal/waitlist-privacy legal/app-privacy legal/app-terms; do
+          for r in support admin legal/privacy legal/terms legal/cookies legal/waitlist-privacy legal/app-privacy legal/app-terms legal/play-disclosure; do
             mkdir -p "build/$r" && cp build/index.html "build/$r/index.html"
           done
           cp build/index.html build/404.html
