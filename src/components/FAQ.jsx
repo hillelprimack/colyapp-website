@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: "Is it free?",
-    a: "Yes — there will always be a free version of Coly with the core symptom-tracking essentials. Later on, we'll add a premium plan with extra features (think advanced AI insights, deeper reports, etc.) for those who want more. Join the waitlist to get early access to both.",
+    a: "Yes — there will always be a free version of Coly with the core symptom-tracking essentials. Later on, we'll add a premium plan with extra features (think advanced AI insights, deeper reports, etc.) for those who want more.",
   },
   {
     q: "I don't have ulcerative colitis — can I still use it?",

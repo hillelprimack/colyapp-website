@@ -1,8 +1,7 @@
-import React, { useEffect, useState } from "react";
-import axios from "axios";
+import React from "react";
 import { motion } from "framer-motion";
 import ColyMascot from "@/components/ColyMascot";
-import WaitlistForm from "@/components/WaitlistForm";
+import AppShowcase from "@/components/AppShowcase";
 import AppBadges from "@/components/AppBadges";
 import Welcome from "@/components/Welcome";
 import FAQ from "@/components/FAQ";
@@ -11,38 +10,24 @@ import FeatureSuggest from "@/components/FeatureSuggest";
 import Wordmark from "@/components/Wordmark";
 import AiEfficiencyCharts from "@/components/AiEfficiencyCharts";
 
-const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
-
 const Landing = () => {
-  const [count, setCount] = useState(null);
-
-  const fetchCount = async () => {
-    try {
-      const res = await axios.get(`${API}/waitlist/count`);
-      setCount(res.data.count);
-    } catch (e) {}
-  };
-
-  useEffect(() => {
-    fetchCount();
-  }, []);
-
   return (
     <div className="min-h-screen bg-coly-cream text-coly-ink overflow-x-hidden">
       <Navbar />
-      <Hero onJoined={fetchCount} />
+      <Hero />
+      <AppShowcase />
       <Welcome />
       <MascotSection />
       <FAQ />
       <FeatureSuggest />
-      <FinalCta onJoined={fetchCount} />
+      <FinalCta />
     </div>
   );
 };
 
 /* ---------------- HERO ---------------- */
 
-const Hero = ({ onJoined }) => (
+const Hero = () => (
   <section className="relative overflow-hidden pt-10 sm:pt-16 pb-12 sm:pb-20" data-testid="hero">
     {/* blurred radial blobs */}
     <div
@@ -68,7 +53,7 @@ const Hero = ({ onJoined }) => (
           className="text-[36px] sm:text-[48px] md:text-[56px] lg:text-[68px] font-black m-0 leading-[1.02] tracking-[-1.5px] sm:tracking-[-2px]"
           style={{ textWrap: "balance" }}
         >
-          Living with IBD diseases,<br />
+          Life with a sensitive gut<br />
           just got a little{" "}
           <span className="relative inline-block">
             <span className="relative z-10 text-coly-green-deep">friendlier.</span>
@@ -95,15 +80,11 @@ const Hero = ({ onJoined }) => (
         </h1>
 
         <p className="text-[17px] sm:text-[19px] leading-[1.5] text-coly-ink-soft max-w-[560px] mx-auto my-5 sm:my-6 font-medium">
-          Track symptoms, meds and flares in seconds — and let Coly&apos;s AI turn the boring stuff into tiny daily wins.
+          Log food and symptoms in seconds. Coly finds your possible triggers and turns weeks of logs into a clear report for your doctor.
         </p>
 
-        <div id="waitlist" className="mb-5 flex justify-center">
-          <WaitlistForm onJoined={onJoined} />
-        </div>
-
-        <div className="mb-10 flex justify-center">
-          <AppBadges />
+        <div id="download" className="mb-10 mt-8 flex justify-center scroll-mt-28">
+          <AppBadges large />
         </div>
       </motion.div>
 
@@ -218,7 +199,7 @@ const MascotSection = () => {
 
 /* ---------------- FINAL CTA ---------------- */
 
-const FinalCta = ({ onJoined }) => (
+const FinalCta = () => (
   <section className="px-6 pt-16 pb-24" data-testid="cta-strip">
     <div className="max-w-[1180px] mx-auto">
       <div
@@ -244,12 +225,11 @@ const FinalCta = ({ onJoined }) => (
 
         <div className="relative max-w-[580px]">
           <h2 className="text-[34px] sm:text-[42px] lg:text-[50px] font-black m-0 tracking-[-1.2px] sm:tracking-[-1.4px] leading-[1.02]">
-            Be the first<br />to log a good day.
+            Know your gut.<br />Get Coly today.
           </h2>
           <p className="text-[15px] sm:text-[17px] leading-[1.5] opacity-90 font-medium my-4 sm:my-5 max-w-[460px]">
-            Drop your email — we'll send one (1) friendly note when Coly is ready, and nothing else.
+            Discover your triggers before they discover you. Free to download on iPhone and Android.
           </p>
-          <WaitlistForm idSuffix="-cta" onJoined={onJoined} />
           <div className="mt-5 sm:mt-6">
             <AppBadges />
           </div>
@@ -275,7 +255,6 @@ const FinalCta = ({ onJoined }) => (
           <a href="/legal/privacy" className="hover:text-coly-green-deep transition-colors">Privacy</a>
           <a href="/legal/terms" className="hover:text-coly-green-deep transition-colors">Terms</a>
           <a href="/legal/cookies" className="hover:text-coly-green-deep transition-colors">Cookies</a>
-          <a href="/legal/waitlist-privacy" className="hover:text-coly-green-deep transition-colors">Waitlist notice</a>
           <a href="/legal/app-privacy" className="hover:text-coly-green-deep transition-colors">App Privacy</a>
           <a href="/legal/app-terms" className="hover:text-coly-green-deep transition-colors">App Terms</a>
           <a href="mailto:support@colyapp.com" className="hover:text-coly-green-deep transition-colors">Email</a>

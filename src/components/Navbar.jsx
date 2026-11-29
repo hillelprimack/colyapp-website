@@ -77,13 +77,13 @@ const Navbar = () => {
 
         {/* Desktop CTA */}
         <a
-          href="#waitlist"
-          onClick={(e) => handleAnchor(e, "#waitlist")}
+          href="#download"
+          onClick={(e) => handleAnchor(e, "#download")}
           className="hidden md:inline-flex items-center gap-2 bg-coly-green text-white rounded-full px-4 py-2.5 font-extrabold text-[13px] hover:-translate-y-0.5 transition-transform"
           style={{ boxShadow: "0 3px 0 #4F8E6A" }}
-          data-testid="nav-cta-join"
+          data-testid="nav-cta-download"
         >
-          Join waitlist
+          Get the app
           <svg
             width="12"
             height="12"
@@ -140,13 +140,13 @@ const Navbar = () => {
                 </a>
               ))}
               <a
-                href="#waitlist"
-                onClick={(e) => handleAnchor(e, "#waitlist")}
+                href="#download"
+                onClick={(e) => handleAnchor(e, "#download")}
                 className="mt-2 inline-flex items-center justify-center gap-2 bg-coly-green text-white rounded-full px-5 py-3 font-extrabold text-[15px]"
                 style={{ boxShadow: "0 3px 0 #4F8E6A" }}
-                data-testid="nav-mobile-cta-join"
+                data-testid="nav-mobile-cta-download"
               >
-                Join waitlist
+                Get the app
               </a>
             </nav>
           </motion.div>

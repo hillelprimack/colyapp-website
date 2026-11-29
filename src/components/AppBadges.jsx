@@ -7,8 +7,8 @@ export const APP_STORE_URL =
 export const GOOGLE_PLAY_URL =
   "https://play.google.com/store/apps/details?id=com.colyapp.app";
 
-export const AppBadges = () => (
-  <div className="flex flex-nowrap sm:flex-wrap gap-2 sm:gap-3 items-stretch w-full sm:w-auto" data-testid="app-badges">
+export const AppBadges = ({ large = false }) => (
+  <div className={`flex flex-nowrap sm:flex-wrap gap-2 sm:gap-3 items-stretch w-full sm:w-auto ${large ? "justify-center sm:gap-4 sm:scale-[1.12] origin-center" : ""}`} data-testid="app-badges">
     <Badge
       label="App Store"
       sub="Download on the"
