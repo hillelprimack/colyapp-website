@@ -3,8 +3,8 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const faqs = [
   {
-    q: "When does Coly launch?",
-    a: "We're aiming for a public launch in summer 2026. If you'd like to test Coly before then, drop us a line at support@colyapp.com — we'll get you onboarded.",
+    q: "Where can I get Coly?",
+    a: "Coly is live on the App Store (iPhone) and Google Play (Android). Tap one of the download buttons on this page.",
   },
   {
     q: "Is my health data safe?",
@@ -16,11 +16,11 @@ const faqs = [
   },
   {
     q: "Is it free?",
-    a: "Yes — there will always be a free version of Coly with the core symptom-tracking essentials. Later on, we'll add a premium plan with extra features (think advanced AI insights, deeper reports, etc.) for those who want more.",
+    a: "Coly is free to download. Using it needs a Coly Pro subscription, monthly or yearly. The price for your country, and any free trial, is shown in the app before you pay. Cancel anytime in your App Store or Google Play settings.",
   },
   {
-    q: "I don't have ulcerative colitis — can I still use it?",
-    a: "Yes. Coly is built around UC and Crohn's, but anyone tracking gut symptoms, IBS, or post-op recovery will feel right at home.",
+    q: "I don't have a diagnosis — can I still use it?",
+    a: "Yes. Coly is for anyone with a sensitive gut: IBS, IBD (Crohn's or colitis), celiac, H. pylori, food intolerances, or no diagnosis yet. Track what you eat and how you feel, spot possible triggers, and bring clear notes to your doctor.",
   },
 ];
 
