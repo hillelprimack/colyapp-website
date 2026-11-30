@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import ColyMascot from "@/components/ColyMascot";
 import AppShowcase from "@/components/AppShowcase";
+import ColyHello from "@/components/ColyHello";
 import AppBadges from "@/components/AppBadges";
 import Welcome from "@/components/Welcome";
 import FAQ from "@/components/FAQ";
@@ -83,8 +84,11 @@ const Hero = () => (
           Log food and symptoms in seconds. Coly finds your possible triggers and turns weeks of logs into a clear report for your doctor.
         </p>
 
-        <div id="download" className="mb-10 mt-8 flex justify-center scroll-mt-28">
-          <AppBadges large />
+        <div id="download" className="mb-10 mt-8 scroll-mt-24">
+          <ColyHello size={132} />
+          <div className="mt-5 sm:mt-6 flex justify-center">
+            <AppBadges large />
+          </div>
         </div>
       </motion.div>
 
