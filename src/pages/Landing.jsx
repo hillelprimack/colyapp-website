@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
 import ColyMascot from "@/components/ColyMascot";
 import AppShowcase from "@/components/AppShowcase";
