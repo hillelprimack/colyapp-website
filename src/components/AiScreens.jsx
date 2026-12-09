@@ -11,7 +11,7 @@ import { Sparkles, TrendingUp, TrendingDown, Brain, Zap, Circle, ChevronRight } 
    ============================================================================ */
 
 const ScreenWrap = ({ children }) => (
-  <div className="absolute inset-0 bg-[#FAF6EE] overflow-hidden select-none pointer-events-none">
+  <div className="absolute inset-0 bg-[#F3FAF6] overflow-hidden select-none pointer-events-none">
     {children}
   </div>
 );
@@ -23,10 +23,10 @@ export const AiInsightsScreen = () => (
       {/* App header */}
       <div className="flex items-center justify-between">
         <div>
-          <div className="text-[11px] font-bold tracking-[1.2px] uppercase text-[#8a9082]">
+          <div className="text-[11px] font-bold tracking-[1.2px] uppercase text-[#6B7A74]">
             Good evening
           </div>
-          <div className="text-[26px] font-black tracking-tight text-[#1E2F23] leading-tight">
+          <div className="text-[26px] font-black tracking-tight text-[#14201A] leading-tight">
             Sam
           </div>
         </div>
@@ -43,7 +43,7 @@ export const AiInsightsScreen = () => (
         className="rounded-3xl p-5 text-white relative overflow-hidden"
         style={{
           background:
-            "linear-gradient(135deg,#3F7556 0%,#6FB089 55%,#8DC8A6 100%)",
+            "linear-gradient(135deg,#3C9A6B 0%,#74D3A0 55%,#74D3A0 100%)",
           boxShadow: "0 20px 40px -20px rgba(63,117,86,0.6)",
         }}
       >
@@ -76,7 +76,7 @@ export const AiInsightsScreen = () => (
         <div className="mt-4 flex items-center gap-2 relative">
           <button
             type="button"
-            className="bg-white text-[#3F7556] rounded-full px-3.5 py-1.5 text-[11px] font-extrabold shadow-sm"
+            className="bg-white text-[#3C9A6B] rounded-full px-3.5 py-1.5 text-[11px] font-extrabold shadow-sm"
           >
             Track dairy
           </button>
@@ -98,22 +98,22 @@ export const AiInsightsScreen = () => (
       >
         <div className="flex items-center justify-between mb-3">
           <div>
-            <div className="text-[10px] font-extrabold tracking-[1.3px] uppercase text-[#8a9082]">
+            <div className="text-[10px] font-extrabold tracking-[1.3px] uppercase text-[#6B7A74]">
               14-day pain trend
             </div>
             <div className="flex items-baseline gap-1.5 mt-0.5">
-              <span className="text-[24px] font-black text-[#1E2F23] leading-none">
+              <span className="text-[24px] font-black text-[#14201A] leading-none">
                 3.2
               </span>
-              <span className="text-[11px] font-bold text-[#8a9082]">/10</span>
-              <span className="ml-2 inline-flex items-center gap-0.5 bg-[#EAF5EC] text-[#3F7556] rounded-full px-2 py-0.5 text-[10px] font-extrabold">
+              <span className="text-[11px] font-bold text-[#6B7A74]">/10</span>
+              <span className="ml-2 inline-flex items-center gap-0.5 bg-[#E6F5EC] text-[#3C9A6B] rounded-full px-2 py-0.5 text-[10px] font-extrabold">
                 <TrendingDown className="w-3 h-3" strokeWidth={3} />
                 -34%
               </span>
             </div>
           </div>
-          <div className="w-9 h-9 rounded-full bg-[#EAF5EC] flex items-center justify-center">
-            <TrendingUp className="w-4 h-4 text-[#3F7556]" strokeWidth={2.6} />
+          <div className="w-9 h-9 rounded-full bg-[#E6F5EC] flex items-center justify-center">
+            <TrendingUp className="w-4 h-4 text-[#3C9A6B]" strokeWidth={2.6} />
           </div>
         </div>
 
@@ -126,20 +126,20 @@ export const AiInsightsScreen = () => (
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.45, duration: 0.6 }}
-        className="rounded-2xl bg-[#FAEDE0] border border-[#F4C95D]/40 p-3.5 flex items-center gap-3"
+        className="rounded-2xl bg-[#E6F5EC] border border-[#F4C95D]/40 p-3.5 flex items-center gap-3"
       >
         <div className="w-9 h-9 rounded-full bg-[#F4C95D] flex items-center justify-center shrink-0">
-          <Zap className="w-4 h-4 text-[#1E2F23]" fill="currentColor" strokeWidth={2} />
+          <Zap className="w-4 h-4 text-[#14201A]" fill="currentColor" strokeWidth={2} />
         </div>
         <div className="flex-1 min-w-0">
-          <div className="text-[12.5px] font-extrabold text-[#1E2F23] leading-tight">
+          <div className="text-[12.5px] font-extrabold text-[#14201A] leading-tight">
             Log tonight&apos;s dinner
           </div>
-          <div className="text-[11px] text-[#8a9082] font-semibold mt-0.5">
+          <div className="text-[11px] text-[#6B7A74] font-semibold mt-0.5">
             Helps Coly refine your triggers.
           </div>
         </div>
-        <ChevronRight className="w-4 h-4 text-[#8a9082] shrink-0" strokeWidth={2.4} />
+        <ChevronRight className="w-4 h-4 text-[#6B7A74] shrink-0" strokeWidth={2.4} />
       </motion.div>
     </div>
   </ScreenWrap>
@@ -162,7 +162,7 @@ const MiniTrend = () => {
             background:
               v > 5
                 ? "linear-gradient(180deg,#F4A28C,#E68069)"
-                : "linear-gradient(180deg,#6FB089,#3F7556)",
+                : "linear-gradient(180deg,#74D3A0,#3C9A6B)",
           }}
         />
       ))}
@@ -175,8 +175,8 @@ const TRIGGERS = [
   { name: "Dairy", pct: 87, direction: "worse", color: "#F4A28C", note: "6 of 8 flares" },
   { name: "Poor sleep (<6h)", pct: 74, direction: "worse", color: "#F4A28C", note: "correlated w/ pain" },
   { name: "Spicy meals", pct: 62, direction: "worse", color: "#F4C95D", note: "next-day discomfort" },
-  { name: "Daily walks", pct: 68, direction: "better", color: "#6FB089", note: "eases pain 22%" },
-  { name: "Hydration ≥ 2L", pct: 55, direction: "better", color: "#6FB089", note: "smoother stools" },
+  { name: "Daily walks", pct: 68, direction: "better", color: "#74D3A0", note: "eases pain 22%" },
+  { name: "Hydration ≥ 2L", pct: 55, direction: "better", color: "#74D3A0", note: "smoother stools" },
 ];
 
 export const AiTriggersScreen = () => (
@@ -185,21 +185,21 @@ export const AiTriggersScreen = () => (
       {/* header */}
       <div>
         <div className="flex items-center gap-2 mb-1">
-          <div className="w-6 h-6 rounded-lg bg-[#3F7556] flex items-center justify-center">
+          <div className="w-6 h-6 rounded-lg bg-[#3C9A6B] flex items-center justify-center">
             <Brain className="w-3.5 h-3.5 text-white" strokeWidth={2.6} />
           </div>
-          <span className="text-[10px] font-extrabold tracking-[1.4px] uppercase text-[#3F7556]">
+          <span className="text-[10px] font-extrabold tracking-[1.4px] uppercase text-[#3C9A6B]">
             AI-detected triggers
           </span>
         </div>
-        <div className="text-[22px] font-black text-[#1E2F23] leading-[1.15] tracking-tight">
+        <div className="text-[22px] font-black text-[#14201A] leading-[1.15] tracking-tight">
           What&apos;s helping.<br />What&apos;s hurting.
         </div>
       </div>
 
       {/* Stats strip */}
       <div className="grid grid-cols-2 gap-2.5">
-        <StatCard label="Better" value="2" color="#3F7556" bg="#EAF5EC" />
+        <StatCard label="Better" value="2" color="#3C9A6B" bg="#E6F5EC" />
         <StatCard label="Worse" value="3" color="#B0554A" bg="#FCE7DE" />
       </div>
 
@@ -224,10 +224,10 @@ export const AiTriggersScreen = () => (
               )}
             </div>
             <div className="flex-1 min-w-0">
-              <div className="text-[13px] font-extrabold text-[#1E2F23] truncate">
+              <div className="text-[13px] font-extrabold text-[#14201A] truncate">
                 {t.name}
               </div>
-              <div className="text-[10.5px] text-[#8a9082] font-semibold mt-0.5 truncate">
+              <div className="text-[10.5px] text-[#6B7A74] font-semibold mt-0.5 truncate">
                 {t.note}
               </div>
             </div>
@@ -238,7 +238,7 @@ export const AiTriggersScreen = () => (
               >
                 {t.pct}%
               </div>
-              <div className="text-[9px] text-[#8a9082] font-bold uppercase tracking-wider mt-0.5">
+              <div className="text-[9px] text-[#6B7A74] font-bold uppercase tracking-wider mt-0.5">
                 match
               </div>
             </div>
@@ -247,8 +247,8 @@ export const AiTriggersScreen = () => (
       </div>
 
       {/* footer */}
-      <div className="flex items-center gap-1.5 justify-center text-[10px] font-bold text-[#8a9082]">
-        <Circle className="w-1.5 h-1.5" fill="#6FB089" strokeWidth={0} />
+      <div className="flex items-center gap-1.5 justify-center text-[10px] font-bold text-[#6B7A74]">
+        <Circle className="w-1.5 h-1.5" fill="#74D3A0" strokeWidth={0} />
         Updated 2 min ago · from 42 days of your data
       </div>
     </div>

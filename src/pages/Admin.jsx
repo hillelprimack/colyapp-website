@@ -145,7 +145,7 @@ const Admin = () => {
             if (draft.trim()) fetchAll(draft.trim());
           }}
           className="bg-white rounded-3xl border border-coly-ink/10 p-8 max-w-md w-full"
-          style={{ boxShadow: "0 30px 80px -40px rgba(47,58,44,0.3)" }}
+          style={{ boxShadow: "0 30px 80px -40px rgba(31,42,55,0.3)" }}
         >
           <div className="flex justify-center mb-4">
             <ColyAvatar size={56} />
@@ -173,8 +173,8 @@ const Admin = () => {
           <button
             type="submit"
             disabled={loading || !draft.trim()}
-            className="mt-5 w-full bg-coly-green text-white rounded-full py-3 font-extrabold inline-flex items-center justify-center gap-2 disabled:opacity-60"
-            style={{ boxShadow: "0 4px 0 #4F8E6A" }}
+            className="mt-5 w-full bg-coly-green-deep text-white rounded-full py-3 font-extrabold inline-flex items-center justify-center gap-2 disabled:opacity-60"
+            style={{ boxShadow: "0 4px 0 #3C9A6B" }}
           >
             {loading ? (
               <>
@@ -210,8 +210,8 @@ const Admin = () => {
             {tab === "waitlist" && (
               <button
                 onClick={onDownload}
-                className="bg-coly-green text-white rounded-full px-4 py-2.5 font-extrabold text-sm inline-flex items-center gap-2"
-                style={{ boxShadow: "0 3px 0 #4F8E6A" }}
+                className="bg-coly-green-deep text-white rounded-full px-4 py-2.5 font-extrabold text-sm inline-flex items-center gap-2"
+                style={{ boxShadow: "0 3px 0 #2E7A55" }}
                 data-testid="admin-csv-btn"
               >
                 <Download className="w-4 h-4" />
@@ -561,8 +561,8 @@ const BroadcastPanel = ({
             type="button"
             onClick={() => setConfirming(true)}
             disabled={sending || waitlistCount === 0}
-            className="w-full bg-coly-green text-white rounded-full py-2.5 font-extrabold text-sm inline-flex items-center justify-center gap-2 disabled:opacity-60"
-            style={{ boxShadow: "0 3px 0 #4F8E6A" }}
+            className="w-full bg-coly-green-deep text-white rounded-full py-2.5 font-extrabold text-sm inline-flex items-center justify-center gap-2 disabled:opacity-60"
+            style={{ boxShadow: "0 3px 0 #2E7A55" }}
             data-testid="broadcast-real-btn"
           >
             <Send className="w-4 h-4" />
@@ -590,8 +590,8 @@ const BroadcastPanel = ({
                 type="button"
                 onClick={onSendReal}
                 disabled={sending}
-                className="flex-1 bg-coly-green text-white rounded-full py-2.5 font-extrabold text-sm inline-flex items-center justify-center gap-2 disabled:opacity-60"
-                style={{ boxShadow: "0 3px 0 #4F8E6A" }}
+                className="flex-1 bg-coly-green-deep text-white rounded-full py-2.5 font-extrabold text-sm inline-flex items-center justify-center gap-2 disabled:opacity-60"
+                style={{ boxShadow: "0 3px 0 #2E7A55" }}
                 data-testid="broadcast-confirm-btn"
               >
                 {sending ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}

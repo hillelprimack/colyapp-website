@@ -57,7 +57,7 @@ const FAQ = () => {
                     <h4 className="text-[19px] font-extrabold tracking-tight m-0">{item.q}</h4>
                     <div
                       className={`w-8 h-8 rounded-full flex items-center justify-center text-[22px] font-bold shrink-0 transition-colors ${
-                        isOpen ? "bg-coly-green text-white" : "bg-coly-surface-alt text-coly-ink"
+                        isOpen ? "bg-coly-green-deep text-white" : "bg-coly-surface-alt text-coly-ink"
                       }`}
                     >
                       {isOpen ? "–" : "+"}
@@ -94,7 +94,7 @@ const FAQ = () => {
             href="mailto:support@colyapp.com"
             data-testid="contact-email-btn"
             className="inline-flex items-center gap-2 bg-coly-ink text-coly-cream px-6 py-3.5 rounded-full font-extrabold text-[15px] hover:bg-coly-green-deep transition-colors"
-            style={{ boxShadow: "0 4px 0 rgba(47,58,44,0.18)" }}
+            style={{ boxShadow: "0 4px 0 rgba(31,42,55,0.18)" }}
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
               <rect x="3" y="5" width="18" height="14" rx="2" />

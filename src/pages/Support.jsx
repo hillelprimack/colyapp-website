@@ -89,7 +89,7 @@ const Support = () => {
         <div className="max-w-3xl mx-auto px-5 sm:px-6 py-4 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2.5 group" data-testid="support-home-link">
             <ColyAvatar size={32} />
-            <Wordmark height={26} color="#3F7556" />
+            <Wordmark height={26} color="#3C9A6B" />
           </Link>
           <Link
             to="/"
@@ -153,10 +153,10 @@ const Support = () => {
             animate={{ scale: 1, opacity: 1 }}
             transition={{ type: "spring", stiffness: 220, damping: 16 }}
             className="bg-white rounded-3xl border border-coly-ink/10 p-8 sm:p-10 text-center"
-            style={{ boxShadow: "0 30px 80px -40px rgba(47,58,44,0.3)" }}
+            style={{ boxShadow: "0 30px 80px -40px rgba(31,42,55,0.3)" }}
             data-testid="support-success"
           >
-            <div className="w-16 h-16 rounded-full bg-coly-green text-white flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 rounded-full bg-coly-green-deep text-white flex items-center justify-center mx-auto mb-4">
               <Check className="w-7 h-7" strokeWidth={3} />
             </div>
             <h2 className="text-[24px] font-black tracking-tight m-0">Message sent!</h2>
@@ -182,7 +182,7 @@ const Support = () => {
           <form
             onSubmit={handleSubmit}
             className="bg-white rounded-3xl border border-coly-ink/10 p-6 sm:p-8 space-y-5"
-            style={{ boxShadow: "0 30px 80px -40px rgba(47,58,44,0.3)" }}
+            style={{ boxShadow: "0 30px 80px -40px rgba(31,42,55,0.3)" }}
             data-testid="support-form"
           >
             <div className="grid sm:grid-cols-2 gap-5">
@@ -283,8 +283,8 @@ const Support = () => {
               whileHover={{ y: -1 }}
               type="submit"
               disabled={loading}
-              className="w-full bg-coly-green text-white rounded-full py-3.5 font-extrabold text-[15px] inline-flex items-center justify-center gap-2 disabled:opacity-70"
-              style={{ boxShadow: "0 4px 0 #4F8E6A" }}
+              className="w-full bg-coly-green-deep text-white rounded-full py-3.5 font-extrabold text-[15px] inline-flex items-center justify-center gap-2 disabled:opacity-70"
+              style={{ boxShadow: "0 4px 0 #3C9A6B" }}
               data-testid="support-submit-btn"
             >
               {loading ? (

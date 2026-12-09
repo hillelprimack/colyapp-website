@@ -9,6 +9,8 @@ const SHOTS = [
   { src: "/assets/app-patterns.webp", title: "Patterns, not guesses", text: "Coly spots foods that tend to go with bad days." },
   { src: "/assets/app-chat.webp", title: "Just tell Coly", text: "Type it like a message. Coly logs it for you." },
   { src: "/assets/app-doctor.webp", title: "Ready for your doctor", text: "Appointments, reports and notes in one place." },
+  { src: "/assets/app-achievements.webp", title: "Unlock badges as you go", text: "Streaks, levels and little wins for showing up." },
+  { src: "/assets/app-community.webp", title: "Share your wins", text: "Cheer each other on in the Coly community." },
 ];
 const LAST = SHOTS.length - 1;
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -54,7 +56,7 @@ const PhoneItem = ({ i, pos, spacing, w, active, onPick }) => {
           rotateX: active ? tx : 0,
           rotateY: active ? ty : 0,
           transformPerspective: 900,
-          boxShadow: "0 28px 55px -22px rgba(47,58,44,0.5)",
+          boxShadow: "0 28px 55px -22px rgba(31,42,55,0.5)",
         }}
         whileTap={{ scale: 0.985 }}
       >

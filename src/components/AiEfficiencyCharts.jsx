@@ -105,12 +105,12 @@ const AccuracyChart = ({ inView }) => {
       >
         <defs>
           <linearGradient id="acc-fill" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#6FB089" stopOpacity="0.35" />
-            <stop offset="100%" stopColor="#6FB089" stopOpacity="0" />
+            <stop offset="0%" stopColor="#74D3A0" stopOpacity="0.35" />
+            <stop offset="100%" stopColor="#74D3A0" stopOpacity="0" />
           </linearGradient>
           <linearGradient id="acc-stroke" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#3F7556" />
-            <stop offset="100%" stopColor="#6FB089" />
+            <stop offset="0%" stopColor="#3C9A6B" />
+            <stop offset="100%" stopColor="#74D3A0" />
           </linearGradient>
         </defs>
 
@@ -219,15 +219,15 @@ const RadialGauge = ({ inView }) => {
         <svg width={size} height={size} className="rotate-[-90deg]">
           <defs>
             <linearGradient id="gauge-g" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#6FB089" />
-              <stop offset="100%" stopColor="#3F7556" />
+              <stop offset="0%" stopColor="#74D3A0" />
+              <stop offset="100%" stopColor="#3C9A6B" />
             </linearGradient>
           </defs>
           <circle
             cx={size / 2}
             cy={size / 2}
             r={r}
-            stroke="#F0EAD6"
+            stroke="#E6F5EC"
             strokeWidth={stroke}
             fill="none"
           />
@@ -350,7 +350,7 @@ const TriggerBars = ({ inView }) => {
                   {isWarm ? (
                     <TrendingUp className="w-3 h-3 text-coly-flare shrink-0" strokeWidth={3} style={{ color: "#B0554A" }} />
                   ) : (
-                    <TrendingDown className="w-3 h-3 shrink-0" strokeWidth={3} style={{ color: "#3F7556" }} />
+                    <TrendingDown className="w-3 h-3 shrink-0" strokeWidth={3} style={{ color: "#3C9A6B" }} />
                   )}
                   <span className="text-[12.5px] font-extrabold text-coly-ink truncate">
                     {t.name}
@@ -358,7 +358,7 @@ const TriggerBars = ({ inView }) => {
                 </div>
                 <span
                   className="text-[11px] font-black tabular-nums"
-                  style={{ color: isWarm ? "#B0554A" : "#3F7556" }}
+                  style={{ color: isWarm ? "#B0554A" : "#3C9A6B" }}
                 >
                   {t.pct}%
                 </span>
@@ -369,7 +369,7 @@ const TriggerBars = ({ inView }) => {
                   style={{
                     background: isWarm
                       ? "linear-gradient(90deg,#F4A28C,#E68069)"
-                      : "linear-gradient(90deg,#6FB089,#3F7556)",
+                      : "linear-gradient(90deg,#74D3A0,#3C9A6B)",
                   }}
                   initial={{ width: 0 }}
                   animate={inView ? { width: `${t.pct}%` } : {}}
@@ -411,13 +411,13 @@ const CardShell = ({ children, className = "", delay = 0, inView }) => (
     transition={{ delay, duration: 0.7, ease: "easeOut" }}
     whileHover={{ y: -4 }}
     className={`bg-white border border-coly-ink/5 rounded-3xl p-5 sm:p-6 ${className}`}
-    style={{ boxShadow: "0 20px 40px -20px rgba(47,58,44,0.15)" }}
+    style={{ boxShadow: "0 20px 40px -20px rgba(31,42,55,0.15)" }}
   >
     {children}
   </motion.div>
 );
 
-const CardHeader = ({ icon: Icon, tag, iconBg = "#EAF5EC", iconColor = "#3F7556" }) => (
+const CardHeader = ({ icon: Icon, tag, iconBg = "#E6F5EC", iconColor = "#3C9A6B" }) => (
   <div className="flex items-center gap-2 mb-3">
     <div
       className="w-7 h-7 rounded-lg flex items-center justify-center"

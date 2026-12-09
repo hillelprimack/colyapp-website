@@ -57,7 +57,7 @@ const Navbar = () => {
           data-testid="navbar-logo"
         >
           <ColyAvatar size={34} />
-          <Wordmark height={28} color="#3F7556" className="sm:!h-[32px]" />
+          <Wordmark height={28} color="#3C9A6B" className="sm:!h-[32px]" />
         </a>
 
         {/* Desktop links — dark pill */}
@@ -79,8 +79,8 @@ const Navbar = () => {
         <a
           href="#download"
           onClick={(e) => handleAnchor(e, "#download")}
-          className="hidden md:inline-flex items-center gap-2 bg-coly-green text-white rounded-full px-4 py-2.5 font-extrabold text-[13px] hover:-translate-y-0.5 transition-transform"
-          style={{ boxShadow: "0 3px 0 #4F8E6A" }}
+          className="hidden md:inline-flex items-center gap-2 bg-coly-green-deep text-white rounded-full px-4 py-2.5 font-extrabold text-[13px] hover:-translate-y-0.5 transition-transform"
+          style={{ boxShadow: "0 3px 0 #2E7A55" }}
           data-testid="nav-cta-download"
         >
           Get the app
@@ -142,8 +142,8 @@ const Navbar = () => {
               <a
                 href="#download"
                 onClick={(e) => handleAnchor(e, "#download")}
-                className="mt-2 inline-flex items-center justify-center gap-2 bg-coly-green text-white rounded-full px-5 py-3 font-extrabold text-[15px]"
-                style={{ boxShadow: "0 3px 0 #4F8E6A" }}
+                className="mt-2 inline-flex items-center justify-center gap-2 bg-coly-green-deep text-white rounded-full px-5 py-3 font-extrabold text-[15px]"
+                style={{ boxShadow: "0 3px 0 #2E7A55" }}
                 data-testid="nav-mobile-cta-download"
               >
                 Get the app

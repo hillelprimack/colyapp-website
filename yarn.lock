@@ -2342,6 +2342,18 @@
     redux-thunk "^3.1.0"
     reselect "^5.1.0"
 
+"@rive-app/canvas@2.57.0":
+  version "2.57.0"
+  resolved "https://registry.yarnpkg.com/@rive-app/canvas/-/canvas-2.57.0.tgz#2a1ed3ced93061e0b69b97938de21116eb95c57d"
+  integrity sha512-//Ip+95b1R2UtbyrCOOSdAtUHyjjeTK7JmClR0Y2cV4QWundUaJ0NHzX6QVY5v0ij89tkI4LIe55jO+FXwD6CQ==
+
+"@rive-app/react-canvas@^4.42.0":
+  version "4.42.0"
+  resolved "https://registry.yarnpkg.com/@rive-app/react-canvas/-/react-canvas-4.42.0.tgz#b23de12c1098ae925e678e174fe560f41e7ccda1"
+  integrity sha512-zFt4nw+kRjZuoEkqLVo8JsidgP+yKxJQWQBypzibT6jUZQtcK1XIg6iK+MPU3xKKQYtePKfxhwgA8oCTzbQqNQ==
+  dependencies:
+    "@rive-app/canvas" "2.57.0"
+
 "@rollup/plugin-babel@^5.2.0":
   version "5.3.1"
   resolved "https://registry.yarnpkg.com/@rollup/plugin-babel/-/plugin-babel-5.3.1.tgz#04bc0608f4aa4b2e4b1aebf284344d0f68fda283"

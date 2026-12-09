@@ -85,7 +85,7 @@ const Hero = () => (
         </p>
 
         <div id="download" className="mb-10 mt-8 scroll-mt-24">
-          <ColyHello size={132} />
+          <ColyHello size={150} />
           <div className="mt-5 sm:mt-6 flex justify-center">
             <AppBadges large />
           </div>
@@ -132,7 +132,7 @@ const MascotSection = () => {
         {/* big mascot card */}
         <div
           className="relative rounded-[28px] sm:rounded-[36px] p-6 sm:p-10 overflow-hidden border border-coly-ink/10 min-h-[260px] sm:min-h-[360px] flex items-center justify-center"
-          style={{ background: "#F3EEE2" }}
+          style={{ background: "#E6F5EC" }}
         >
           {/* dotted bg */}
           <svg width="520" height="380" className="absolute inset-0 pointer-events-none">
@@ -141,13 +141,13 @@ const MascotSection = () => {
               const cx = (seed / 233280) * 520;
               const cy = ((seed * 1.7) % 380);
               const r = ((seed * 0.013) % 3) + 1.5;
-              return <circle key={i} cx={cx} cy={cy} r={r} fill="#6FB089" opacity="0.25" />;
+              return <circle key={i} cx={cx} cy={cy} r={r} fill="#74D3A0" opacity="0.25" />;
             })}
           </svg>
           <div className="absolute w-[210px] h-[210px] sm:w-[260px] sm:h-[260px] rounded-full bg-coly-green/15" />
           <div
             className="relative"
-            style={{ filter: "drop-shadow(0 18px 30px rgba(47,58,44,0.18))" }}
+            style={{ filter: "drop-shadow(0 18px 30px rgba(31,42,55,0.18))" }}
           >
             <ColyMascot size={170} className="sm:hidden" mood={mood} withSparkles animate />
             <div className="hidden sm:block">
@@ -180,13 +180,13 @@ const MascotSection = () => {
                   transition={{ type: "spring", stiffness: 400, damping: 18 }}
                   className={`px-4 py-2.5 rounded-full font-extrabold text-[13px] inline-flex items-center gap-1.5 transition-colors ${
                     active
-                      ? "bg-coly-green text-white"
+                      ? "bg-coly-green-deep text-white"
                       : "bg-white text-coly-ink border-2 border-coly-ink/10 hover:border-coly-green"
                   }`}
                   style={
                     active
-                      ? { boxShadow: "0 4px 0 #4F8E6A, 0 6px 14px rgba(111,176,137,0.35)" }
-                      : { boxShadow: "0 2px 0 rgba(47,58,44,0.08)" }
+                      ? { boxShadow: "0 4px 0 #3C9A6B, 0 6px 14px rgba(111,176,137,0.35)" }
+                      : { boxShadow: "0 2px 0 rgba(31,42,55,0.08)" }
                   }
                 >
                   <span className="text-base leading-none">{m.emoji}</span>
@@ -207,8 +207,8 @@ const FinalCta = () => (
   <section className="px-6 pt-16 pb-24" data-testid="cta-strip">
     <div className="max-w-[1180px] mx-auto">
       <div
-        className="relative bg-coly-green text-white rounded-[36px] p-10 sm:p-16 overflow-hidden"
-        style={{ boxShadow: "0 8px 0 #4F8E6A, 0 24px 60px rgba(47,58,44,0.18)" }}
+        className="relative bg-coly-green-deep text-white rounded-[36px] p-10 sm:p-16 overflow-hidden"
+        style={{ boxShadow: "0 8px 0 #3C9A6B, 0 24px 60px rgba(31,42,55,0.18)" }}
       >
         {/* decorative circles */}
         <div className="absolute -top-[120px] -right-[80px] w-[360px] h-[360px] rounded-full bg-white/10" />
@@ -221,7 +221,7 @@ const FinalCta = () => (
           viewport={{ once: true }}
           transition={{ type: "spring", stiffness: 60, damping: 14, delay: 0.2 }}
           className="absolute right-4 -bottom-2 sm:right-12 hidden sm:block"
-          style={{ filter: "drop-shadow(0 12px 20px rgba(47,58,44,0.2))" }}
+          style={{ filter: "drop-shadow(0 12px 20px rgba(31,42,55,0.2))" }}
           data-testid="cta-mascot"
         >
           <ColyMascot size={170} bodyColor="#fff" mood="good" withSparkles className="-rotate-[8deg] lg:scale-110" />
@@ -251,7 +251,7 @@ const FinalCta = () => (
       >
         <div className="flex items-center gap-2 flex-wrap justify-center">
           <ColyMascot size={28} mood="good" withSparkles={false} animate={false} />
-          <Wordmark height={22} color="#1E2F23" />
+          <Wordmark height={22} color="#14201A" />
           <span>· Made with 💚 for gut warriors</span>
         </div>
         <div className="flex flex-wrap gap-x-4 gap-y-1.5 justify-center font-semibold text-[11px]">

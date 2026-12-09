@@ -7,31 +7,31 @@ body {
     font-family: 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    background-color: #FAF6EE;
-    color: #2F3A2C;
+    background-color: #F3FAF6;
+    color: #1F2A37;
 }
 
 @layer base {
     :root {
-        --background: 36 50% 95%;           /* #FAF6EE */
-        --foreground: 110 13% 20%;          /* #2F3A2C */
+        --background: 144 45% 97%;   /* #F3FAF6 */
+        --foreground: 213 28% 16%;   /* #1F2A37 */
         --card: 0 0% 100%;
-        --card-foreground: 110 13% 20%;
+        --card-foreground: 213 28% 16%;
         --popover: 0 0% 100%;
-        --popover-foreground: 110 13% 20%;
-        --primary: 138 31% 56%;             /* #6FB089 */
-        --primary-foreground: 0 0% 100%;
-        --secondary: 36 35% 92%;
-        --secondary-foreground: 110 13% 20%;
-        --muted: 36 30% 90%;
-        --muted-foreground: 100 8% 50%;     /* #7A8576 */
-        --accent: 138 28% 88%;
-        --accent-foreground: 138 32% 30%;
+        --popover-foreground: 213 28% 16%;
+        --primary: 153 56% 65%;   /* #74D3A0 */
+        --primary-foreground: 213 28% 16%;
+        --secondary: 144 40% 93%;
+        --secondary-foreground: 213 28% 16%;
+        --muted: 144 30% 91%;
+        --muted-foreground: 156 9% 45%;   /* #6B7A74 */
+        --accent: 144 40% 93%;
+        --accent-foreground: 149 44% 41%;
         --destructive: 0 78% 60%;
         --destructive-foreground: 0 0% 98%;
-        --border: 110 13% 20% / 0.08;
-        --input: 110 13% 20% / 0.08;
-        --ring: 138 31% 56%;
+        --border: 213 28% 16% / 0.08;
+        --input: 213 28% 16% / 0.08;
+        --ring: 153 56% 65%;
         --radius: 1rem;
     }
 }
@@ -87,11 +87,11 @@ body {
 
 /* Buttons style helpers */
 .btn-coly-primary {
-    @apply bg-coly-green hover:bg-coly-green-deep text-white font-semibold rounded-full px-6 py-3 shadow-[0_6px_0_0_#5E9A6A] transition-all duration-150 active:translate-y-[3px] active:shadow-[0_3px_0_0_#5E9A6A];
+    @apply bg-coly-green-deep hover:bg-[#2E7A55] text-white font-semibold rounded-full px-6 py-3 shadow-[0_6px_0_0_#2E7A55] transition-all duration-150 active:translate-y-[3px] active:shadow-[0_3px_0_0_#2E7A55];
 }
 
 .card-coly {
-    @apply bg-white rounded-3xl border border-[#EFE2D2] shadow-[0_4px_0_0_#EFE2D2];
+    @apply bg-white rounded-3xl border border-[#D3EBDD] shadow-[0_4px_0_0_#D3EBDD];
 }
 
 /* Fancy floating dots background */
@@ -136,9 +136,9 @@ body {
 
 /* Scrollbar prettify */
 ::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track { background: #FAEDE0; }
-::-webkit-scrollbar-thumb { background: #D6E8D9; border-radius: 9999px; border: 2px solid #FAEDE0; }
-::-webkit-scrollbar-thumb:hover { background: #7BB286; }
+::-webkit-scrollbar-track { background: #E6F5EC; }
+::-webkit-scrollbar-thumb { background: #CDEFDC; border-radius: 9999px; border: 2px solid #E6F5EC; }
+::-webkit-scrollbar-thumb:hover { background: #74D3A0; }
 
 
 /* Coly-styled range slider (used in AI Efficiency charts) */
@@ -147,7 +147,7 @@ body {
   appearance: none;
   height: 6px;
   border-radius: 9999px;
-  background: linear-gradient(90deg, #BCE0C6 0%, #6FB089 100%);
+  background: linear-gradient(90deg, #B9EBD0 0%, #74D3A0 100%);
   outline: none;
 }
 .coly-slider::-webkit-slider-thumb {
@@ -157,7 +157,7 @@ body {
   height: 18px;
   border-radius: 9999px;
   background: #ffffff;
-  border: 3px solid #3F7556;
+  border: 3px solid #3C9A6B;
   box-shadow: 0 3px 10px -2px rgba(63,117,86,0.5);
   cursor: grab;
   transition: transform 120ms ease;
@@ -168,7 +168,7 @@ body {
   height: 18px;
   border-radius: 9999px;
   background: #ffffff;
-  border: 3px solid #3F7556;
+  border: 3px solid #3C9A6B;
   box-shadow: 0 3px 10px -2px rgba(63,117,86,0.5);
   cursor: grab;
 }

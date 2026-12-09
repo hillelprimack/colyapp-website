@@ -26,7 +26,7 @@ export const PhoneFrame = ({ children, scale = 0.62, rotate = 0, className = "",
         }}
       >
         <div
-          className="relative overflow-hidden bg-[#FAF6EE] font-sans antialiased"
+          className="relative overflow-hidden bg-[#F3FAF6] font-sans antialiased"
           style={{
             width: W,
             height: H,
@@ -87,7 +87,7 @@ export const PhoneFrame = ({ children, scale = 0.62, rotate = 0, className = "",
             {bare ? (
               <div className="absolute inset-0">{children}</div>
             ) : (
-              <div className="pt-[54px] relative h-full bg-[#FAF6EE]">{children}</div>
+              <div className="pt-[54px] relative h-full bg-[#F3FAF6]">{children}</div>
             )}
           </div>
           {/* Home indicator */}
@@ -121,16 +121,16 @@ export const SCREENSHOTS = {
 
 /* ---------------- Insights screen ---------------- */
 export const InsightsScreen = () => (
-  <div className="min-h-full bg-[#FAF6EE] text-[#2F3A2C] font-sans px-[18px] pt-[18px] pb-[110px]">
+  <div className="min-h-full bg-[#F3FAF6] text-[#1F2A37] font-sans px-[18px] pt-[18px] pb-[110px]">
     <ScreenHeader title="Insights" right="30 days" />
 
     {/* Trend hero card */}
-    <div className="bg-white rounded-3xl p-[18px] border border-[#2F3A2C]/10 flex items-center gap-[14px]">
+    <div className="bg-white rounded-3xl p-[18px] border border-[#1F2A37]/10 flex items-center gap-[14px]">
       <ColyMascot size={72} mood="good" withSparkles animate={false} />
       <div className="flex-1">
-        <div className="text-[12px] font-extrabold text-[#7A8576] uppercase tracking-wider">Trend</div>
+        <div className="text-[12px] font-extrabold text-[#6B7A74] uppercase tracking-wider">Trend</div>
         <div className="text-[22px] font-black leading-tight">Pain ↓ 38% vs last month</div>
-        <div className="text-[12px] text-[#7A8576] mt-0.5">Whatever you're doing — keep going.</div>
+        <div className="text-[12px] text-[#6B7A74] mt-0.5">Whatever you're doing — keep going.</div>
       </div>
     </div>
 
@@ -140,8 +140,8 @@ export const InsightsScreen = () => (
       <svg viewBox="0 0 300 80" width="100%" height="80" preserveAspectRatio="none">
         <defs>
           <linearGradient id="painGrad" x1="0" x2="0" y1="0" y2="1">
-            <stop offset="0%" stopColor="#6FB089" stopOpacity="0.4" />
-            <stop offset="100%" stopColor="#6FB089" stopOpacity="0" />
+            <stop offset="0%" stopColor="#74D3A0" stopOpacity="0.4" />
+            <stop offset="100%" stopColor="#74D3A0" stopOpacity="0" />
           </linearGradient>
         </defs>
         <path
@@ -151,15 +151,15 @@ export const InsightsScreen = () => (
         <path
           d="M0 59 L10 66 L20 52 L30 45 L40 38 L50 52 L60 59 L70 66 L80 66 L90 59 L100 52 L110 45 L120 38 L130 31 L140 45 L150 52 L160 59 L170 66 L180 66 L190 73 L200 66 L210 59 L220 52 L230 59 L240 66 L250 73 L260 73 L270 66 L280 73 L290 80"
           fill="none"
-          stroke="#6FB089"
+          stroke="#74D3A0"
           strokeWidth="2"
           strokeLinejoin="round"
         />
         {[0, 50, 100, 150, 200, 250].map((x, i) => (
-          <circle key={i} cx={x} cy={[59, 52, 52, 52, 66, 73][i]} r="3" fill="#6FB089" />
+          <circle key={i} cx={x} cy={[59, 52, 52, 52, 66, 73][i]} r="3" fill="#74D3A0" />
         ))}
       </svg>
-      <div className="flex justify-between text-[10px] font-bold text-[#7A8576] mt-1.5">
+      <div className="flex justify-between text-[10px] font-bold text-[#6B7A74] mt-1.5">
         <span>Mar 30</span>
         <span>Apr 14</span>
         <span>Apr 28</span>
@@ -169,7 +169,7 @@ export const InsightsScreen = () => (
     {/* Stats grid */}
     <div className="mt-4 grid grid-cols-2 gap-2.5">
       <StatCard label="Flare-up days" value="3" sub="of 30" valueColor="#E25C3D" />
-      <StatCard label="Calm days" value="22" sub="of 30" valueColor="#6FB089" />
+      <StatCard label="Calm days" value="22" sub="of 30" valueColor="#74D3A0" />
       <StatCard label="Avg pain" value="2.4" sub="↓ from 3.9" valueColor="#F2C14E" />
       <StatCard label="Med adherence" value="94%" sub="this month" valueColor="#F4A28C" />
     </div>
@@ -182,7 +182,7 @@ export const InsightsScreen = () => (
         <div className="text-[14px] font-extrabold leading-snug">
           Pain tends to flare on days you skip evening Mesalazine.
         </div>
-        <div className="text-[11px] font-bold text-[#7A8576] mt-1">
+        <div className="text-[11px] font-bold text-[#6B7A74] mt-1">
           Based on 30 days of your own data — not medical advice.
         </div>
       </div>
@@ -194,14 +194,14 @@ export const InsightsScreen = () => (
 
 /* ---------------- Home screen ---------------- */
 export const HomeScreen = () => (
-  <div className="min-h-full bg-[#FAF6EE] text-[#2F3A2C] font-sans px-[18px] pt-[18px] pb-[110px]">
+  <div className="min-h-full bg-[#F3FAF6] text-[#1F2A37] font-sans px-[18px] pt-[18px] pb-[110px]">
     <ScreenHeader title="Coly" leftIcon="settings" rightIcon="bell" />
 
     {/* Hi I'm Coly card */}
-    <div className="rounded-[28px] p-[20px] border border-[#2F3A2C]/10 relative overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #F3EEE2 0%, #FFFFFF 100%)" }}>
+    <div className="rounded-[28px] p-[20px] border border-[#1F2A37]/10 relative overflow-hidden"
+      style={{ background: "linear-gradient(180deg, #E6F5EC 0%, #FFFFFF 100%)" }}>
       <div className="absolute top-2.5 right-3.5 opacity-50">
-        <svg width="60" height="40" viewBox="0 0 60 40" fill="#6FB089">
+        <svg width="60" height="40" viewBox="0 0 60 40" fill="#74D3A0">
           <circle cx="10" cy="8" r="2" />
           <circle cx="30" cy="20" r="1.5" />
           <circle cx="50" cy="6" r="1.8" />
@@ -210,26 +210,26 @@ export const HomeScreen = () => (
       <div className="flex items-center gap-3.5">
         <ColyMascot size={96} mood="quiet" withSparkles={false} animate={false} />
         <div className="flex-1">
-          <div className="text-[12px] font-extrabold text-[#7A8576] uppercase tracking-wider">Tue, Apr 28</div>
+          <div className="text-[12px] font-extrabold text-[#6B7A74] uppercase tracking-wider">Tue, Apr 28</div>
           <div className="text-[22px] font-black leading-snug mt-1">Hi, I'm Coly!</div>
-          <div className="text-[13px] text-[#7A8576] mt-1">How's your gut feeling?</div>
+          <div className="text-[13px] text-[#6B7A74] mt-1">How's your gut feeling?</div>
         </div>
       </div>
       {/* Level + XP */}
       <div className="mt-4 flex items-center gap-3">
         <div
-          className="w-10 h-10 rounded-xl bg-[#6FB089] text-white flex items-center justify-center font-black text-base"
-          style={{ boxShadow: "0 3px 0 #4F8E6A" }}
+          className="w-10 h-10 rounded-xl bg-[#74D3A0] text-white flex items-center justify-center font-black text-base"
+          style={{ boxShadow: "0 3px 0 #2E7A55" }}
         >
           4
         </div>
         <div className="flex-1">
-          <div className="flex justify-between text-[12px] font-bold text-[#7A8576] mb-1">
+          <div className="flex justify-between text-[12px] font-bold text-[#6B7A74] mb-1">
             <span>Gut Guardian</span>
             <span>240 / 400 XP</span>
           </div>
-          <div className="w-full h-2.5 bg-[#F3EEE2] rounded-full border border-[#2F3A2C]/10 overflow-hidden">
-            <div className="h-full bg-[#6FB089] rounded-full" style={{ width: "60%" }} />
+          <div className="w-full h-2.5 bg-[#E6F5EC] rounded-full border border-[#1F2A37]/10 overflow-hidden">
+            <div className="h-full bg-[#74D3A0] rounded-full" style={{ width: "60%" }} />
           </div>
         </div>
       </div>
@@ -237,8 +237,8 @@ export const HomeScreen = () => (
 
     {/* Big CTA */}
     <button
-      className="mt-3.5 w-full h-14 px-5 bg-[#6FB089] text-white rounded-full font-extrabold text-[17px] inline-flex items-center justify-center gap-2"
-      style={{ boxShadow: "0 4px 0 #4F8E6A, 0 4px 14px rgba(47,58,44,0.12)" }}
+      className="mt-3.5 w-full h-14 px-5 bg-[#74D3A0] text-white rounded-full font-extrabold text-[17px] inline-flex items-center justify-center gap-2"
+      style={{ boxShadow: "0 4px 0 #3C9A6B, 0 4px 14px rgba(31,42,55,0.12)" }}
     >
       Log today's symptoms
       <Arrow />
@@ -253,16 +253,16 @@ export const HomeScreen = () => (
           </svg>
           <div className="text-[24px] font-black">12</div>
         </div>
-        <div className="text-[11px] font-bold text-[#7A8576] mt-0.5">day streak</div>
+        <div className="text-[11px] font-bold text-[#6B7A74] mt-0.5">day streak</div>
       </Card>
       <Card pad={14}>
         <div className="flex items-center gap-2">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="#6FB089">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#74D3A0">
             <path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z" />
           </svg>
           <div className="text-[24px] font-black">2</div>
         </div>
-        <div className="text-[11px] font-bold text-[#7A8576] mt-0.5">good days</div>
+        <div className="text-[11px] font-bold text-[#6B7A74] mt-0.5">good days</div>
       </Card>
       <Card pad={14}>
         <div className="flex items-center gap-2">
@@ -272,7 +272,7 @@ export const HomeScreen = () => (
           </svg>
           <div className="text-[24px] font-black">3/3</div>
         </div>
-        <div className="text-[11px] font-bold text-[#7A8576] mt-0.5">meds today</div>
+        <div className="text-[11px] font-bold text-[#6B7A74] mt-0.5">meds today</div>
       </Card>
     </div>
 
@@ -280,7 +280,7 @@ export const HomeScreen = () => (
     <div className="mt-4">
       <div className="flex items-center justify-between mb-2.5">
         <div className="font-black text-[16px] tracking-tight">Today's quests</div>
-        <div className="font-bold text-[13px] text-[#4F8E6A]">See all</div>
+        <div className="font-bold text-[13px] text-[#3C9A6B]">See all</div>
       </div>
       <Card pad={14}>
         <Quest done text="Morning check-in" xp="+20 XP" />
@@ -317,14 +317,14 @@ export const HomeScreen = () => (
 const ScreenHeader = ({ title, right, leftIcon, rightIcon }) => (
   <div className="flex items-center justify-between h-12 mb-2">
     <div className="w-10">
-      <button className="w-10 h-10 rounded-full bg-white border border-[#2F3A2C]/10 flex items-center justify-center">
+      <button className="w-10 h-10 rounded-full bg-white border border-[#1F2A37]/10 flex items-center justify-center">
         {leftIcon === "settings" ? (
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F3A2C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F2A37" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <circle cx="12" cy="12" r="3" />
             <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" />
           </svg>
         ) : (
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F3A2C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F2A37" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <path d="M19 12H5" />
             <path d="M11 5l-7 7 7 7" />
           </svg>
@@ -334,12 +334,12 @@ const ScreenHeader = ({ title, right, leftIcon, rightIcon }) => (
     <div className="font-black text-[17px]">{title}</div>
     <div className="w-10 flex justify-end">
       {right ? (
-        <div className="text-[12px] font-extrabold text-[#7A8576] px-3 py-2 bg-white rounded-full border border-[#2F3A2C]/10 whitespace-nowrap">
+        <div className="text-[12px] font-extrabold text-[#6B7A74] px-3 py-2 bg-white rounded-full border border-[#1F2A37]/10 whitespace-nowrap">
           {right}
         </div>
       ) : (
-        <button className="w-10 h-10 rounded-full bg-white border border-[#2F3A2C]/10 flex items-center justify-center">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F3A2C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <button className="w-10 h-10 rounded-full bg-white border border-[#1F2A37]/10 flex items-center justify-center">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F2A37" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
             <path d="M10 21a2 2 0 0 0 4 0" />
           </svg>
@@ -355,8 +355,8 @@ const SectionTitle = ({ children }) => (
 
 const Card = ({ children, pad = 16 }) => (
   <div
-    className="bg-white rounded-[22px] border border-[#2F3A2C]/10"
-    style={{ padding: pad, boxShadow: "0 1px 0 rgba(47,58,44,0.08), 0 6px 16px rgba(47,58,44,0.04)" }}
+    className="bg-white rounded-[22px] border border-[#1F2A37]/10"
+    style={{ padding: pad, boxShadow: "0 1px 0 rgba(31,42,55,0.08), 0 6px 16px rgba(31,42,55,0.04)" }}
   >
     {children}
   </div>
@@ -364,34 +364,34 @@ const Card = ({ children, pad = 16 }) => (
 
 const StatCard = ({ label, value, sub, valueColor }) => (
   <Card pad={14}>
-    <div className="text-[11px] font-extrabold text-[#7A8576] uppercase tracking-wider">{label}</div>
+    <div className="text-[11px] font-extrabold text-[#6B7A74] uppercase tracking-wider">{label}</div>
     <div className="text-[26px] font-black leading-none mt-1" style={{ color: valueColor }}>
       {value}
     </div>
-    <div className="text-[11px] font-bold text-[#7A8576] mt-0.5">{sub}</div>
+    <div className="text-[11px] font-bold text-[#6B7A74] mt-0.5">{sub}</div>
   </Card>
 );
 
 const Quest = ({ done, text, xp, progress, last }) => (
   <div
-    className={`flex items-center gap-3 py-2.5 ${last ? "" : "border-b border-[#2F3A2C]/10"}`}
+    className={`flex items-center gap-3 py-2.5 ${last ? "" : "border-b border-[#1F2A37]/10"}`}
   >
     {done ? (
-      <div className="w-7 h-7 rounded-full bg-[#6FB089] flex items-center justify-center">
+      <div className="w-7 h-7 rounded-full bg-[#74D3A0] flex items-center justify-center">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
           <path d="M5 13l4 4L19 7" />
         </svg>
       </div>
     ) : (
-      <div className="w-7 h-7 rounded-full border-2 border-[#2F3A2C]/10" />
+      <div className="w-7 h-7 rounded-full border-2 border-[#1F2A37]/10" />
     )}
     <div className="flex-1">
-      <div className={`text-[14px] font-bold ${done ? "text-[#7A8576] line-through" : ""}`}>
+      <div className={`text-[14px] font-bold ${done ? "text-[#6B7A74] line-through" : ""}`}>
         {text}
       </div>
       {progress != null && (
         <div className="mt-1.5">
-          <div className="w-full h-1.5 bg-[#F3EEE2] rounded-full border border-[#2F3A2C]/10 overflow-hidden">
+          <div className="w-full h-1.5 bg-[#E6F5EC] rounded-full border border-[#1F2A37]/10 overflow-hidden">
             <div className="h-full bg-[#F4A28C] rounded-full" style={{ width: `${progress}%` }} />
           </div>
         </div>
@@ -406,14 +406,14 @@ const BottomNav = ({ active }) => (
     className="absolute left-3 right-3 bottom-6 bg-white rounded-[28px] flex justify-around items-center z-30"
     style={{
       padding: "10px 6px",
-      boxShadow: "0 8px 24px rgba(47,58,44,0.1), 0 0 0 1px rgba(47,58,44,0.08)",
+      boxShadow: "0 8px 24px rgba(31,42,55,0.1), 0 0 0 1px rgba(31,42,55,0.08)",
     }}
   >
     <NavBtn label="Home" active={active === "home"} icon={<HomeIcon />} />
     <NavBtn label="Insights" active={active === "insights"} icon={<InsightsIcon />} />
     <button
-      className="w-[60px] h-[60px] rounded-full bg-[#6FB089] text-white flex items-center justify-center -mt-7"
-      style={{ boxShadow: "0 4px 0 #4F8E6A, 0 8px 18px rgba(47,58,44,0.18)" }}
+      className="w-[60px] h-[60px] rounded-full bg-[#74D3A0] text-white flex items-center justify-center -mt-7"
+      style={{ boxShadow: "0 4px 0 #3C9A6B, 0 8px 18px rgba(31,42,55,0.18)" }}
     >
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 5v14M5 12h14" />
@@ -427,11 +427,11 @@ const BottomNav = ({ active }) => (
 const NavBtn = ({ label, icon, active }) => (
   <button
     className="border-0 bg-transparent flex flex-col items-center gap-0.5 px-2 py-1 min-w-[56px]"
-    style={{ color: active ? "#4F8E6A" : "#7A8576" }}
+    style={{ color: active ? "#3C9A6B" : "#6B7A74" }}
   >
     <div
       className="px-2.5 py-1 rounded-full"
-      style={{ background: active ? "#F3EEE2" : "transparent" }}
+      style={{ background: active ? "#E6F5EC" : "transparent" }}
     >
       {icon}
     </div>

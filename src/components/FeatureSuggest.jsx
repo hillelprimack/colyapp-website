@@ -19,7 +19,7 @@ const FeatureSuggest = () => (
         whileHover={{ y: -3 }}
         data-testid="feature-suggest-card"
         className="group block relative bg-white border-2 border-coly-ink/5 rounded-[32px] p-8 sm:p-12 overflow-hidden"
-        style={{ boxShadow: "0 6px 0 rgba(47,58,44,0.04), 0 30px 60px -30px rgba(47,58,44,0.15)" }}
+        style={{ boxShadow: "0 6px 0 rgba(31,42,55,0.04), 0 30px 60px -30px rgba(31,42,55,0.15)" }}
       >
         {/* decorative blobs */}
         <div
@@ -45,8 +45,8 @@ const FeatureSuggest = () => (
               If you feel a feature needs to be in the app, or something is missing —
               tell us under here. Every idea from a real gut warrior shapes what we build next.
             </p>
-            <div className="mt-6 inline-flex items-center gap-2 bg-coly-green text-white rounded-full px-5 py-3 font-extrabold text-[14px] sm:text-[15px] group-hover:gap-3 transition-all"
-              style={{ boxShadow: "0 4px 0 #4F8E6A" }}
+            <div className="mt-6 inline-flex items-center gap-2 bg-coly-green-deep text-white rounded-full px-5 py-3 font-extrabold text-[14px] sm:text-[15px] group-hover:gap-3 transition-all"
+              style={{ boxShadow: "0 4px 0 #3C9A6B" }}
             >
               Suggest a feature
               <ArrowRight className="w-4 h-4" />

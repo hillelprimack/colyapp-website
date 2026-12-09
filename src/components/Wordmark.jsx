@@ -7,7 +7,7 @@ const WORDMARK_URL =
   "/assets/coly-logo.png";
 
 const Wordmark = ({
-  color = "#3F7556",
+  color = "#3C9A6B",
   height = 28,
   inline = false,
   className = "",

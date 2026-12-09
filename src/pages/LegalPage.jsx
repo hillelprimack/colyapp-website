@@ -24,7 +24,7 @@ const LegalPage = () => {
         <div className="max-w-3xl mx-auto px-5 sm:px-6 py-4 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2.5 group">
             <ColyAvatar size={32} />
-            <Wordmark height={26} color="#3F7556" />
+            <Wordmark height={26} color="#3C9A6B" />
           </Link>
           <Link
             to="/"

@@ -33,7 +33,7 @@ const Welcome = () => {
         <div
           className="relative rounded-[28px] sm:rounded-[36px] border border-coly-ink/10 bg-white p-6 sm:p-12 lg:p-16 overflow-hidden"
           style={{
-            boxShadow: "0 1px 0 rgba(47,58,44,0.05), 0 30px 80px -40px rgba(47,58,44,0.25)",
+            boxShadow: "0 1px 0 rgba(31,42,55,0.05), 0 30px 80px -40px rgba(31,42,55,0.25)",
           }}
         >
           {/* corner Coly */}
@@ -50,7 +50,7 @@ const Welcome = () => {
           {/* tape decoration */}
           <div
             className="absolute top-3 left-1/2 -translate-x-1/2 w-24 h-5 rounded-sm rotate-2 hidden sm:block"
-            style={{ background: "rgba(244,201,93,0.45)", border: "1px dashed rgba(47,58,44,0.15)" }}
+            style={{ background: "rgba(244,201,93,0.45)", border: "1px dashed rgba(31,42,55,0.15)" }}
           />
 
           <div className="relative grid lg:grid-cols-[1fr_1.8fr] gap-8 lg:gap-12 items-start">
@@ -86,7 +86,7 @@ const Welcome = () => {
               <h2 className="text-[30px] sm:text-[40px] lg:text-[48px] font-black m-0 leading-[1.05] tracking-[-1px]">
                 Hi there <span className="inline-block animate-wiggle origin-bottom-right">👋</span>
                 <br />
-                I'm <Wordmark inline color="#3F7556" />.
+                I'm <Wordmark inline color="#3C9A6B" />.
               </h2>
               <div className="mt-6 space-y-4 text-[16px] sm:text-[17px] leading-[1.6] text-coly-ink-soft font-medium max-w-[640px] mx-auto lg:mx-0">
                 <p>
